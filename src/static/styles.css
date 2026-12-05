@@ -665,12 +665,213 @@ footer {
   background-color: rgba(255, 255, 255, 0.3);
 }
 
+#announcements-container {
+  width: 100%;
+}
+
 .announcement-banner {
   background-color: #4caf50;
   color: white;
   text-align: center;
   padding: 15px;
   font-weight: bold;
+  border-bottom: 2px solid #388e3c;
 }
+
+.announcements-modal-content {
+  max-width: 800px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 15px;
+}
+
+.modal-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.close-announcements-modal {
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #aaa;
+  transition: color 0.3s;
+}
+
+.close-announcements-modal:hover,
+.close-announcements-modal:focus {
+  color: #000;
+}
+
+.modal-body {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.announcements-list {
+  margin-bottom: 30px;
+}
+
+.announcement-item {
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 12px;
+  transition: box-shadow 0.2s;
+}
+
+.announcement-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.announcement-message {
+  margin: 0 0 10px 0;
+  font-weight: 500;
+  color: #333;
+  word-break: break-word;
+}
+
+.announcement-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 10px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.announcement-date {
+  display: flex;
+  flex-direction: column;
+}
+
+.announcement-date-label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 3px;
+}
+
+.announcement-date-value {
+  color: #666;
+}
+
+.announcement-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn-edit, .btn-delete {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-edit {
+  background-color: #2196F3;
+  color: white;
+}
+
+.btn-edit:hover {
+  background-color: #0b7dda;
+}
+
+.btn-delete {
+  background-color: #f44336;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #da190b;
+}
+
+.btn-primary {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #388e3c;
+}
+
+.add-announcement-section {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.add-announcement-section h4 {
+  margin-top: 0;
+  color: #333;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+#add-announcement-form .form-group {
+  margin-bottom: 15px;
+}
+
+#add-announcement-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+#add-announcement-form textarea,
+#add-announcement-form input[type="datetime-local"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+#add-announcement-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+#add-announcement-form input[type="datetime-local"]:focus,
+#add-announcement-form textarea:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.empty-announcements {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+  font-style: italic;
+}
+
 
 
